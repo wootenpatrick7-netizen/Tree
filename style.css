@@ -1,0 +1,4 @@
+body{margin:0;background:#111;color:white;font-family:sans-serif}
+#ui{position:fixed;top:10px;left:10px;background:#222;padding:10px;border-radius:10px}
+#tooltip{position:fixed;bottom:10px;left:10px;background:#333;padding:10px;border-radius:10px}
+.hidden{display:none}

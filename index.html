@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Idle Worlds Advanced</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ui">
+💰 <span id="money">0</span> |
+⚡ <span id="income">0</span>/s |
+🌍 <span id="world">1</span> |
+⭐ Prestige: <span id="prestige">0</span> |
+📈 Level: <span id="level">1</span>
+<button onclick="prestigeReset()">Prestige</button>
+</div>
+
+<canvas id="game"></canvas>
+<div id="tooltip" class="hidden"></div>
+
+<script src="worlds.js"></script>
+<script src="upgrades.js"></script>
+<script src="save.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
